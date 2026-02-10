@@ -9,6 +9,12 @@ The app types out a developer-style Valentine proposal, shows floating hearts, a
 
 ---
 
+## 💻 Demo
+
+[![App Demo](./demo.png)](https://hafsahabib76.github.io/developer_valentine_special/)
+
+---
+
 ## ✨ Features
 
 - Typing animation with code-style text
